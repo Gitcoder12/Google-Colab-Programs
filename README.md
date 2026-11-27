@@ -37,3 +37,9 @@ This section supplements the maintainer-authored README above; it does not repla
 - Running a reproducible Python notebook in Google Colab
 - Exploring GPU-accelerated model training
 - Loading and preprocessing a research dataset
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
